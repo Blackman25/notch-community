@@ -1,0 +1,10 @@
+.openai/
+.sites-checkout/
+.env
+.env.*
+*.key
+*.pem
+*.apk
+*.keystore
+node_modules/
+.DS_Store
