@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A locally calibrated, offline screen ruler and general measurement aid.">
+  <title>Notch Community — Screen gauge</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="src/gauge.js"></script>
+  <script defer src="src/app.js"></script>
+</head>
+<body>
+<header><div class="brand"><span aria-hidden="true">⌁</span> Notch</div><span class="edition">Community</span></header>
+<main>
+  <div class="intro"><h1>Screen gauge</h1><p>Calibrate your display with a physical ruler, then preview an adjustable measurement.</p></div>
+  <section aria-labelledby="calibration-title">
+    <div class="row"><h2 id="calibration-title">Display calibration</h2><output id="status" aria-live="polite">Not calibrated</output></div>
+    <p>Adjust the line until its two end marks are exactly 20 mm apart against a physical ruler.</p>
+    <div class="viewport" aria-label="20 millimetre reference"><div class="reference" id="reference"><span>20 mm</span></div></div>
+    <label for="scale">Reference line size</label>
+    <input id="scale" type="range" min="2" max="12" step="0.01" value="6">
+    <div class="row buttons"><button type="button" class="secondary" id="reset">Reset</button><button type="button" id="save">Save calibration</button></div>
+  </section>
+  <section aria-labelledby="measure-title">
+    <div class="row"><h2 id="measure-title">Measurement</h2><output id="amount" for="length">30.0 mm</output></div>
+    <div class="viewport" id="viewport" tabindex="0" aria-label="Measurement preview; scroll horizontally if needed">
+      <div class="ruler" id="ruler"></div>
+    </div>
+    <label for="length">Length (millimetres)</label>
+    <input id="length" type="range" min="0" max="80" step="0.5" value="30">
+    <p id="hint" aria-live="polite">First save a calibration to enable the gauge.</p>
+  </section>
+  <footer>Local-only prototype. Verify critical measurements with a physical instrument. Calibration stays on your device.</footer>
+</main>
+</body>
+</html>
