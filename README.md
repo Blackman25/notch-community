@@ -9,7 +9,7 @@ Notch Community is an offline, browser-based display ruler and general measureme
 - Store or reset the calibration on your device.
 - Run without accounts, external services, dependencies, or network requests.
 
-This is a separate community edition. It does not include the private Notch key-code estimator or model-specific profiles, the previously compiled Android APK, or any SG7 business code. The original live Site is unchanged.
+Notch Community is a standalone open-source project focused solely on general display calibration and measurement.
 
 ## Run
 
@@ -37,4 +37,4 @@ Genuine accessibility, calibration, responsive-layout, and documentation improve
 
 ## License
 
-GNU GPL version 3 only. See LICENSE. Commercial use is permitted under its terms. The prior Android APK and SG7 project are not part of this release.
+GNU GPL version 3 only. See LICENSE. Commercial use is permitted under its terms. The license applies to the files in this repository.
